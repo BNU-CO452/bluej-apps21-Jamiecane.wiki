@@ -1,5 +1,5 @@
-# Student Name: Home Page 
-## Student ID: {21900000}
+# Jamie Cane : Home Page 
+## Student ID: 22027384
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
 
