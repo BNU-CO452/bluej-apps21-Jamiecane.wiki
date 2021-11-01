@@ -85,7 +85,7 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-Testing STAGE 01: (/Users/jamiecane/Desktop/App21-02 Grades Testing Stage 1.pnghttps://github.com/Jamiecane/BlueJ-Apps/blob/master/wiki_images/App21-02%20Grades%20Testing%20Stage%201.png?raw=true)
+![Testing Stage 01](https://github.com/Jamiecane/BlueJ-Apps/blob/master/wiki_images/App21-02%20Grades%20Testing%20Stage%201.png)
 
 [Link to the Terminal Window Tests Stage 1]()     
 [Link to the Terminal Window Tests Stage 2]()
