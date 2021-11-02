@@ -100,5 +100,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. (Feature) Able to add multi modules to a students course
 2. (Feature) Able to add multi students and assign to different courses and modules.
 3. (Improvement) Can now print out total grade as well as the mark for the module.
-4. (Limitation) Unable to change grade once it has been set to student.
+4. (Feature) Works out the final grade determined from the four modules
 5. (Feature) Can determine whether a student passes/fails based on the mark provided
