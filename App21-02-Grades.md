@@ -87,6 +87,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 ![Testing Stage 01](https://github.com/Jamiecane/BlueJ-Apps/blob/master/wiki_images/App21-02%20Grades%20Testing%20Stage%201.png)
 
+![Testing Stage 02](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app212-grades/tests/TestingStage02Grades.png?raw=true)
+
 [Link to the Terminal Window Tests Stage 1]()     
 [Link to the Terminal Window Tests Stage 2]()
 
@@ -98,5 +100,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. (Feature) Able to add multi modules to a students course
 2. (Feature) Able to add multi students and assign to different courses and modules.
 3. (Improvement) Can now print out total grade as well as the mark for the module.
-4. (Limitation) Unable to 
-5. Feature/Improvement/Limitation
+4. (Limitation) Unable to change grade once it has been set to student.
+5. (Feature) Can determine whether a student passes/fails based on the mark provided
