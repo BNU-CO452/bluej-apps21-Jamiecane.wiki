@@ -96,7 +96,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em> Features, Improvements, Limitations </em>
 
 1. (Feature) Able to add multi modules to a students course
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
+2. (Feature) Able to add multi students and assign to different courses and modules.
+3. (Improvement) Can now print out total grade as well as the mark for the module.
+4. (Limitation) Unable to 
 5. Feature/Improvement/Limitation
