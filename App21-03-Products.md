@@ -49,7 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 
-![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App213-ProductsTestingStage01.png)
+![Product Tests]Testing Stage 01: (https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App213-ProductsTestingStage01.png)
 
 *this image should be replaced by a screen shot taken by the student*
 
@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App21-03%20Products%20Testing%20stage%202%20requirements%20)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
