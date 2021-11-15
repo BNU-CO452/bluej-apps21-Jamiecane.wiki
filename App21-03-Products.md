@@ -49,7 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 
-![Testing Stage 01] (https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App213-ProductsTestingStage01.png)
+![Testing Stage 01](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App213-ProductsTestingStage01.png)
 
 
 ### Stage 2: Testing StockDemo
