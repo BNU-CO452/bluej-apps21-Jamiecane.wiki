@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 
 [A Link to the Terminal Window Printout of Tests Stage 1]()     
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App21-03%20Products%20Testing%20stage%202%20requirements%20)     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+[A Link to the Terminal Window Printout of Tests Stage 3](https://github.com/BNU-CO452/bluej-apps21-Jamiecane/blob/master/app213-products/tests/App21-03-Products%20Testing%2001.txt)    
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
