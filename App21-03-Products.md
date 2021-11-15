@@ -75,8 +75,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Feature: Enables the user to buy and sell set quantities of specific stock
+2. Feature: The ability to manage stock levels by product type (i.e. Xbox One)
+3. Limitation: No User Interface.
+4. Feature: Able to locate products in the stock list based in the products unique ID.
+5. Improvement: Option to automatically renew stock when stock levels are low.
