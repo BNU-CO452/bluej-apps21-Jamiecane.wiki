@@ -88,10 +88,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 05 | Remove Product | "remove", existing ID | Product Removed | removes product by 1 | fails to print |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | error | expected |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | increases stock by 4 | expected |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | sells input amount by ID | expected |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Can only search by ID | Misunderstood requirements |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | N/A | N/A |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | N/A | N/A |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
