@@ -81,13 +81,13 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 products printed | expected |
+| 02 | Quit App | "quit" | Application ends | application no longer receives input | expected |
+| 03 | Add Product | "add", new ID and name | Product added | New and ID added | expected |
+| 04 | Add Product | "add", existing ID | Error Message | added new product with same ID | not expected |
+| 05 | Remove Product | "remove", existing ID | Product Removed | removes product by 1 | fails to print |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | error | expected |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | increases stock by 4 | expected |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
